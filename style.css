@@ -48,3 +48,14 @@ footer p{margin:0 0 .6rem}
 blockquote{margin:0 0 1rem;padding:.75rem 1rem;background:var(--panel);border-left:6px solid var(--brand)}
 @media (max-width:30rem){ body{font-size:1rem} .btn{display:block;margin-right:0} }
 pre{margin:0 0 1rem;padding:.75rem 1rem;background:var(--panel);border:1px solid var(--border);overflow-x:auto;font-size:.95rem;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* WCAG 2.2 checker page: demo section */
+.demo{border:2px dashed var(--border);padding:1rem;margin:0 0 1rem;position:relative}
+.demo .row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:0 0 1rem}
+.tiny{width:16px;height:16px;padding:0;border:2px solid var(--brand);background:#fff;border-radius:3px;cursor:pointer;min-height:0}
+.tiny.far{margin:0 1.5rem}
+.stickybar{position:sticky;top:0;z-index:5;height:3rem;margin-top:-3rem;background:var(--brand);color:#fff;padding:.5rem 1rem;display:flex;align-items:center}
+.coverlink{display:inline-block;height:2rem}
+.slider-demo{padding:.25rem 0}
+.bookmarklet{display:inline-block;padding:.7rem 1.25rem;border:2px solid var(--brand);border-radius:6px;background:var(--brand);color:#fff;font-weight:700;text-decoration:none;min-height:2.75rem}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}

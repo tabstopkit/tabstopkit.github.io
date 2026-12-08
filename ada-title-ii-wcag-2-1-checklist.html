@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADA Title II web accessibility checklist: WCAG 2.1 AA and 2027 dates | Tabstop Kit</title>
+<meta name="description" content="ADA Title II web rule: WCAG 2.1 AA standard, compliance dates (26 April 2027 and 2028), the five exceptions and a practical audit plan, from ADA.gov.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Tabstop Kit</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#editions">Editions and prices</a></li>
+        <li><a href="en-301-549-v4-1-1.html">Guide: EN 301 549 V4.1.1</a></li>
+        <li><a href="accessibility-audit-report-template.html">Audit report template</a></li>
+        <li><a href="wcag-2-2-aa-checklist.html">WCAG 2.2 AA checklist</a></li>
+        <li><a href="accessibility-statement-template.html">Statement template</a></li>
+        <li><a href="ada-title-ii-wcag-2-1-checklist.html" aria-current="page">Guide: ADA Title II</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<h1>ADA Title II web accessibility checklist: WCAG 2.1 AA and the compliance dates</h1>
+<p>Last updated: 8 December 2026</p>
+
+<h2 id="summary">What the rule requires</h2>
+<p>The US Department of Justice published a final rule on 24 April 2024 (89 FR 31320) that updates its regulations for Title II of the Americans with Disabilities Act. It sets specific requirements for the web content and mobile apps of state and local governments. The technical standard is WCAG 2.1, Level AA. The rule applies to web content and mobile apps that a state or local government provides or makes available, including through a contractor or vendor.</p>
+<p>Sources: <a href="https://www.ada.gov/resources/2024-03-08-web-rule/">Fact Sheet: New Rule on the Accessibility of Web Content and Mobile Apps (ADA.gov)</a> and <a href="https://www.federalregister.gov/documents/2024/04/24/2024-07758/nondiscrimination-on-the-basis-of-disability-accessibility-of-web-information-and-services-of-state-and-local-government-entities">the final rule, 89 FR 31320 (Federal Register)</a>.</p>
+
+<h2 id="dates">Compliance dates</h2>
+<p>The dates depend on the population of the public entity. On 20 April 2026 the Department published an interim final rule (91 FR 20902, effective 20 April 2026) that extended both dates. Its abstract says the date for entities with a total population of 50,000 or more moved from 24 April 2026 to 26 April 2027, and the date for entities with fewer than 50,000 people, or any special district government, moved from 26 April 2027 to 26 April 2028.</p>
+<div class="tablewrap" role="region" aria-label="ADA Title II web rule compliance dates, scrollable" tabindex="0">
+<table>
+  <caption>Compliance dates for the ADA Title II web and mobile app rule, after the 2026 interim final rule</caption>
+  <thead>
+    <tr><th scope="col">Public entity</th><th scope="col">Compliance date</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">State or local government with a population of 50,000 or more</th><td>26 April 2027</td></tr>
+    <tr><th scope="row">State or local government with a population of 0 to 49,999</th><td>26 April 2028</td></tr>
+    <tr><th scope="row">Special district government</th><td>26 April 2028</td></tr>
+  </tbody>
+</table>
+</div>
+<p>ADA.gov says population is calculated in a specific way using data from the US Census Bureau, so it is not always the number you would first expect. It also says that after its date an entity must keep meeting WCAG 2.1 Level AA. Read ADA.gov's population steps before you fix a date for your own entity.</p>
+<p>Sources: <a href="https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web">Extension of Compliance Dates, interim final rule, 91 FR 20902 (Federal Register)</a>, <a href="https://www.ada.gov/resources/web-rule-first-steps/">Web rule: first steps (ADA.gov)</a> and <a href="https://www.ada.gov/resources/2024-03-08-web-rule/">Fact Sheet (ADA.gov)</a>.</p>
+
+<h2 id="exceptions">The exceptions, briefly</h2>
+<p>The Department lists five exceptions. Content that falls under one does not have to meet WCAG 2.1 Level AA. Each exception has conditions, and the fact sheet says that if a condition is missing the content generally must still meet the standard.</p>
+<ol>
+  <li><strong>Archived web content.</strong> All four of these must be true: the content was created before the compliance date (or reproduces older paper or physical media), it is kept only for reference, research or recordkeeping, it is kept in a special archive area, and it has not been changed since it was archived.</li>
+  <li><strong>Preexisting conventional electronic documents.</strong> Word processing, presentation, PDF or spreadsheet files that were available on the entity's website or mobile app before the compliance date. It does not cover documents currently used to apply for, access or take part in the entity's services.</li>
+  <li><strong>Content posted by a third party</strong> that is not posting because of a contractual, licensing or other arrangement with the entity. Content posted by the entity's own contractor or vendor does not qualify.</li>
+  <li><strong>Individualized, password-protected documents.</strong> Word processing, presentation, PDF or spreadsheet files that are about a specific person, property or account and are password-protected or otherwise secured.</li>
+  <li><strong>Preexisting social media posts</strong> made before the compliance date.</li>
+</ol>
+<p>The fact sheet also says that even when an exception applies, the entity still has to provide effective communication, reasonable modifications and equal opportunity, so it would likely still need to give the content to a person with a disability in an accessible format. Separately, the rule does not require actions that would result in a fundamental alteration or an undue burden.</p>
+<p>Source: <a href="https://www.ada.gov/resources/2024-03-08-web-rule/#summary-of-the-exceptions">Summary of the Exceptions (ADA.gov)</a>.</p>
+
+<h2 id="audit-plan">A practical audit plan</h2>
+<p>This plan follows the order of ADA.gov's "first steps" guidance, with testing steps added by us.</p>
+<ol>
+  <li><strong>Find your date.</strong> Work out your population as ADA.gov describes, then use the table above.</li>
+  <li><strong>List your content.</strong> Inventory the websites, web applications, mobile apps and third-party tools (payments, calendars, maps, reservations) that you provide or that vendors provide for you.</li>
+  <li><strong>Apply the exceptions.</strong> Mark what falls under an exception and write down why, using the conditions above.</li>
+  <li><strong>Choose samples.</strong> For each in-scope site, pick the key tasks and page templates, such as paying a bill, searching, filling in a form, and booking a service, plus the navigation, search and footer that repeat across pages.</li>
+  <li><strong>Test against the 50 criteria.</strong> Use both automated and manual checks. Record Pass, Fail or Not applicable for each criterion with evidence. See <a href="#criteria">the criteria count</a> below.</li>
+  <li><strong>Prioritize.</strong> ADA.gov suggests starting with content that lets people do key tasks, is used often, has been flagged as inaccessible, is new, repeats across pages, or is based on a template.</li>
+  <li><strong>Check vendor contracts.</strong> The rule covers content a vendor provides or posts for you, so ask vendors to show how their product meets WCAG 2.1 Level AA.</li>
+  <li><strong>Write policies and retest.</strong> Set a policy for new content and retest after fixes and before your date.</li>
+</ol>
+<p>Source: <a href="https://www.ada.gov/resources/web-rule-first-steps/">Web rule: first steps (ADA.gov)</a>, Action Steps 5 to 11.</p>
+
+<h2 id="criteria">What "WCAG 2.1 AA" means as a list</h2>
+<p>WCAG 2.1 Level AA means every success criterion at Level A and Level AA in WCAG 2.1. By our count that is 50 criteria: 30 at Level A and 20 at Level AA. WCAG 2.2 adds six criteria at Level A or AA and removes 4.1.1 Parsing, so its Level A and AA list has 55. The DOJ rule names WCAG 2.1, not 2.2, so a 2.2-only checklist is not the right scope for this rule on its own. See <a href="wcag-2-1-vs-2-2-differences.html">WCAG 2.1 vs 2.2: what changes for an audit</a> for the mapping and our <a href="wcag-2-2-aa-checklist.html">WCAG 2.2 AA checklist</a> for the 2.2 list. Testing 2.1 AA and then adding the six new 2.2 criteria is a reasonable way to cover both.</p>
+<p>Source for WCAG 2.2 adding criteria and removing 4.1.1: <a href="https://www.w3.org/TR/WCAG22/#new-features-in-wcag-2-2">WCAG 2.2, New Features, W3C</a>. The 2.1 counts are from our own criteria data, not stated in the DOJ rule.</p>
+<p>Tabstop Kit's audit workbook has a target dropdown on its Project sheet. You can choose "WCAG 2.1 AA (EN 301 549 V3.2.1)" and the Criteria sheet then marks only the criteria in scope for that target. The kit is a working tool for the audit. It does not make a site compliant.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li><a href="https://www.ada.gov/resources/web-rule-first-steps/">Web rule: first steps, ADA.gov</a>: standard, compliance dates, 2026 interim final rule, action steps.</li>
+  <li><a href="https://www.ada.gov/resources/2024-03-08-web-rule/">Fact Sheet: New Rule on the Accessibility of Web Content and Mobile Apps, ADA.gov</a>: scope, exceptions, fundamental alteration and undue burden.</li>
+  <li><a href="https://www.federalregister.gov/documents/2024/04/24/2024-07758/nondiscrimination-on-the-basis-of-disability-accessibility-of-web-information-and-services-of-state-and-local-government-entities">Final rule, 89 FR 31320 (24 April 2024), Federal Register</a>.</li>
+  <li><a href="https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web">Interim final rule, 91 FR 20902 (20 April 2026), Federal Register</a>.</li>
+  <li><a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2, W3C</a>.</li>
+</ul>
+
+<h2 id="next">Next step</h2>
+<p>Want a starting point? Try the <a href="index.html">free quick check</a>, or see the <a href="index.html#editions">paid kit editions</a>.</p>
+
+<p><strong>Not legal advice.</strong> This page summarises public sources about a US regulation as of 8 December 2026. It is not legal advice and does not guarantee compliance or certify anything. Dates and rules can change, so check ADA.gov and ask a qualified lawyer what applies to your entity.</p>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Tabstop Kit, the EAA Audit Kit. Contact: <a href="mailto:tabstopkit@gmail.com">tabstopkit@gmail.com</a>.</p>
+    <p>Payments are handled by Polar.sh (merchant of record).</p>
+    <p><a href="privacy.html">Privacy notice</a></p>
+    <p>Not legal advice. No guarantee of compliance or certification.</p>
+    <p>W3C, WCAG and EN 301 549 are referenced as standards; Tabstop Kit is not affiliated with W3C or ETSI/CEN/CENELEC.</p>
+  </div>
+</footer>
+</body>
+</html>

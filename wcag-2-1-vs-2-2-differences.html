@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WCAG 2.1 vs 2.2: the 9 new criteria and what changes for audits | Tabstop Kit</title>
+<meta name="description" content="WCAG 2.1 vs 2.2 for audits: the nine new success criteria with levels, 4.1.1 Parsing removed, and a table of how audit scope changes from 50 to 55 criteria.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Tabstop Kit</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#editions">Editions and prices</a></li>
+        <li><a href="en-301-549-v4-1-1.html">Guide: EN 301 549 V4.1.1</a></li>
+        <li><a href="accessibility-audit-report-template.html">Audit report template</a></li>
+        <li><a href="wcag-2-2-aa-checklist.html">WCAG 2.2 AA checklist</a></li>
+        <li><a href="accessibility-statement-template.html">Statement template</a></li>
+        <li><a href="wcag-2-1-vs-2-2-differences.html" aria-current="page">Guide: WCAG 2.1 vs 2.2</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<h1>WCAG 2.1 vs 2.2: what is new and what changes for an audit</h1>
+<p>Last updated: 8 December 2026</p>
+
+<h2 id="summary">The short version</h2>
+<p>WCAG 2.2 adds nine success criteria to WCAG 2.1 and removes one, 4.1.1 Parsing. W3C describes the approach as additive: it says sites that conform to WCAG 2.2 also conform to WCAG 2.1. Of the nine new criteria, six are at Level A or AA and three are at Level AAA. For an audit at Level A and AA, that means six criteria to add and one to drop.</p>
+<p>W3C's Accessibility Guidelines Working Group recommends that sites adopt WCAG 2.2 as their conformance target, even if formal obligations mention previous versions. Which version you must report against still depends on the rule or contract that applies to you.</p>
+<p>Source: <a href="https://www.w3.org/TR/WCAG22/#new-features-in-wcag-2-2">WCAG 2.2, New Features in WCAG 2.2 (W3C)</a> and <a href="https://www.w3.org/TR/WCAG22/#comparison-with-wcag-2-1">Comparison with WCAG 2.1 (W3C)</a>.</p>
+
+<h2 id="new">The nine new success criteria</h2>
+<div class="tablewrap" role="region" aria-label="New success criteria in WCAG 2.2, scrollable" tabindex="0">
+<table>
+  <caption>Success criteria new in WCAG 2.2, with level and what to do in an A and AA audit</caption>
+  <thead>
+    <tr><th scope="col">SC</th><th scope="col">Name</th><th scope="col">Level</th><th scope="col">In WCAG 2.1</th><th scope="col">Audit action</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">2.4.11</th><td>Focus Not Obscured (Minimum)</td><td>AA</td><td>Not in 2.1</td><td>Add. Test with sticky headers, cookie banners and chat widgets showing.</td></tr>
+    <tr><th scope="row">2.4.12</th><td>Focus Not Obscured (Enhanced)</td><td>AAA</td><td>Not in 2.1</td><td>Outside an A and AA audit.</td></tr>
+    <tr><th scope="row">2.4.13</th><td>Focus Appearance</td><td>AAA</td><td>Not in 2.1</td><td>Outside an A and AA audit.</td></tr>
+    <tr><th scope="row">2.5.7</th><td>Dragging Movements</td><td>AA</td><td>Not in 2.1</td><td>Add. Check each drag interaction for a single-pointer alternative.</td></tr>
+    <tr><th scope="row">2.5.8</th><td>Target Size (Minimum)</td><td>AA</td><td>Not in 2.1</td><td>Add. Measure small controls against the 24 by 24 CSS pixel size and its exceptions.</td></tr>
+    <tr><th scope="row">3.2.6</th><td>Consistent Help</td><td>A</td><td>Not in 2.1</td><td>Add. Compare repeated help links across pages.</td></tr>
+    <tr><th scope="row">3.3.7</th><td>Redundant Entry</td><td>A</td><td>Not in 2.1</td><td>Add. Walk through multi-step forms such as checkout.</td></tr>
+    <tr><th scope="row">3.3.8</th><td>Accessible Authentication (Minimum)</td><td>AA</td><td>Not in 2.1</td><td>Add. Test login with a password manager, paste and any CAPTCHA.</td></tr>
+    <tr><th scope="row">3.3.9</th><td>Accessible Authentication (Enhanced)</td><td>AAA</td><td>Not in 2.1</td><td>Outside an A and AA audit.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>The SC numbers, names and levels are from W3C's list. The "audit action" column is our short summary, not W3C wording, so read each success criterion in full before you record a result.</p>
+
+<h2 id="removed">4.1.1 Parsing is removed</h2>
+<p>W3C says WCAG 2.2 has removed one success criterion, 4.1.1 Parsing, and that authors who are required by policy to conform with WCAG 2.0 or 2.1 may need to continue to test and report 4.1.1. So the rule is: if the target is 2.1, keep testing it; if the target is 2.2, there is nothing to test and no row for it.</p>
+<p>Source: <a href="https://www.w3.org/TR/WCAG22/#comparison-with-wcag-2-1">Comparison with WCAG 2.1 (W3C)</a>.</p>
+
+<h2 id="scope">What changes for audit scope</h2>
+<p>This mapping compares the Level A and AA scope of each version. The counts are from the criteria data behind Tabstop Kit, and the new-criteria and removed-criterion facts agree with the W3C pages cited above.</p>
+<div class="tablewrap" role="region" aria-label="Audit scope for WCAG 2.1 AA and WCAG 2.2 AA, scrollable" tabindex="0">
+<table>
+  <caption>Level A and AA scope of WCAG 2.1 and WCAG 2.2</caption>
+  <thead>
+    <tr><th scope="col">Scope</th><th scope="col">WCAG 2.1 AA</th><th scope="col">WCAG 2.2 AA</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Level A criteria</th><td>30</td><td>31 (adds 3.2.6 and 3.3.7, drops 4.1.1)</td></tr>
+    <tr><th scope="row">Level AA criteria</th><td>20</td><td>24 (adds 2.4.11, 2.5.7, 2.5.8 and 3.3.8)</td></tr>
+    <tr><th scope="row">Total to test</th><td>50</td><td>55</td></tr>
+    <tr><th scope="row">4.1.1 Parsing</th><td>Test it</td><td>Not in the standard</td></tr>
+    <tr><th scope="row">Level AAA</th><td>Out of scope</td><td>Out of scope, including the three new AAA criteria</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Practical points:</p>
+<ul>
+  <li>Moving a 2.1 audit to 2.2 means testing six more criteria and no longer reporting 4.1.1. Everything else in the A and AA list keeps its number.</li>
+  <li>The six new criteria are mostly manual: target size, focus behind sticky elements, drag alternatives, repeated help, repeated form entry and login. Automated tools may not cover them fully.</li>
+  <li>If a client's rule names WCAG 2.1, such as the US <a href="ada-title-ii-wcag-2-1-checklist.html">ADA Title II web rule</a>, audit to 2.1. You can still test the six extra 2.2 criteria and report them as additional findings.</li>
+  <li>W3C says sites that conform to 2.2 also conform to 2.1, so fixing a site for 2.2 should not make its 2.1 result worse.</li>
+</ul>
+
+<h2 id="kit">Targets in Tabstop Kit</h2>
+<p>The audit workbook has a conformance target dropdown. "WCAG 2.2 AA (EN 301 549 V4.1.1)" is the default and "WCAG 2.1 AA (EN 301 549 V3.2.1)" is the other option. The Criteria sheet marks which criteria are in scope for the chosen target and the dashboard counts only those. Our free <a href="wcag-2-2-aa-checklist.html">WCAG 2.2 AA checklist</a> lists the 55 criteria in 2.2 scope.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li><a href="https://www.w3.org/TR/WCAG22/#new-features-in-wcag-2-2">WCAG 2.2, New Features in WCAG 2.2, W3C</a>: the nine new criteria and their levels.</li>
+  <li><a href="https://www.w3.org/TR/WCAG22/#comparison-with-wcag-2-1">WCAG 2.2, Comparison with WCAG 2.1, W3C</a>: 4.1.1 Parsing removed, backwards compatibility.</li>
+</ul>
+
+<h2 id="next">Next step</h2>
+<p>Want a starting point? Try the <a href="index.html">free quick check</a>, or see the <a href="index.html#editions">paid kit editions</a>.</p>
+
+<p><strong>Not legal advice.</strong> This page compares two technical standards using the W3C text. It is not legal advice and does not guarantee compliance or certify anything. Ask a qualified lawyer which version applies to a particular business.</p>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Tabstop Kit, the EAA Audit Kit. Contact: <a href="mailto:tabstopkit@gmail.com">tabstopkit@gmail.com</a>.</p>
+    <p>Payments are handled by Polar.sh (merchant of record).</p>
+    <p><a href="privacy.html">Privacy notice</a></p>
+    <p>Not legal advice. No guarantee of compliance or certification.</p>
+    <p>W3C, WCAG and EN 301 549 are referenced as standards; Tabstop Kit is not affiliated with W3C or ETSI/CEN/CENELEC.</p>
+  </div>
+</footer>
+</body>
+</html>
