@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EN 301 549 V4.1.1: what changed for web accessibility audits | Tabstop Kit</title>
+<meta name="description" content="What changed in EN 301 549 V4.1.1 for web accessibility audits: six new WCAG 2.2 clauses with how to test each, 4.1.1 Parsing now Void, and the status under the EAA and the WAD.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Tabstop Kit</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#editions">Editions and prices</a></li>
+        <li><a href="en-301-549-v4-1-1.html" aria-current="page">Guide: EN 301 549 V4.1.1</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<h1>EN 301 549 V4.1.1: what changed for web accessibility audits</h1>
+<p>Last updated: 8 December 2026</p>
+
+<h2 id="summary">What changed, in short</h2>
+<p>ETSI published EN 301 549 V4.1.1 on 2026-09-02. According to its foreword, the requirements of clauses 9 (web), 10 (non-web documents) and 11 (non-web software) have all been updated to align with WCAG 2.2. The previous version, V3.2.1 (2021), aligns with WCAG 2.1.</p>
+<p>For a web audit, three things change:</p>
+<ul>
+  <li>Six clauses are new in clause 9. They are listed in the <a href="#new-clauses">table below</a>.</li>
+  <li>Clause 9.4.1.1 (4.1.1 Parsing) is now "Void". See <a href="#parsing">4.1.1 Parsing</a>.</li>
+  <li>Clause 9 now refers to WCAG 2.2, so your evidence and criteria wording should cite WCAG 2.2 rather than 2.1.</li>
+</ul>
+<p>It matters for auditors because a report that cites V3.2.1 or WCAG 2.1 no longer reflects the current text of the standard, and the six new clauses are not covered by a WCAG 2.1 checklist. Which version a client needs depends on the rules that apply to them: see <a href="#status">status under the EAA and the WAD</a>.</p>
+
+<h2 id="new-clauses">The six new web clauses</h2>
+<div class="tablewrap" role="region" aria-label="New web clauses in EN 301 549 V4.1.1, scrollable" tabindex="0">
+<table>
+  <caption>New web clauses in EN 301 549 V4.1.1 (clause 9) and the WCAG 2.2 success criteria they require</caption>
+  <thead>
+    <tr><th scope="col">V4.1.1 clause</th><th scope="col">WCAG 2.2 SC</th><th scope="col">Level</th><th scope="col">What to check</th><th scope="col">How to test it</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">9.2.4.11 Focus not obscured (minimum)</th><td>2.4.11</td><td>AA</td><td>A component that has keyboard focus is not entirely hidden behind content the author added, such as a sticky header or cookie banner.</td><td>Tab through the page with sticky and overlay elements showing, and confirm each focused item is at least partly visible.</td></tr>
+    <tr><th scope="row">9.2.5.7 Dragging movements</th><td>2.5.7</td><td>AA</td><td>Anything that works by dragging can also be done with a single pointer without dragging, unless dragging is essential.</td><td>Find each drag interaction, such as sliders or sortable lists, and check there is a click or tap alternative, such as buttons or a text field.</td></tr>
+    <tr><th scope="row">9.2.5.8 Target size (minimum)</th><td>2.5.8</td><td>AA</td><td>Pointer targets are at least 24 by 24 CSS pixels, unless an exception applies, such as enough spacing, inline links in text, or an equivalent control.</td><td>Measure small buttons and icons in browser developer tools, and where one is smaller than 24 by 24 check which exception applies.</td></tr>
+    <tr><th scope="row">9.3.2.6 Consistent help</th><td>3.2.6</td><td>A</td><td>If help options such as contact details or a chat link are repeated across pages, they appear in the same place relative to other content.</td><td>Compare several pages of the same site and check that help links keep the same order relative to the surrounding content.</td></tr>
+    <tr><th scope="row">9.3.3.7 Redundant entry</th><td>3.3.7</td><td>A</td><td>Information the user already gave in a process is filled in automatically or offered for selection, instead of being asked again.</td><td>Walk through a multi-step form such as checkout and see whether details like a delivery address are asked for twice.</td></tr>
+    <tr><th scope="row">9.3.3.8 Accessible authentication (minimum)</th><td>3.3.8</td><td>AA</td><td>No login step depends on a cognitive function test, such as remembering a password or solving a puzzle, unless an alternative or an assisting mechanism is offered.</td><td>Try logging in with a password manager and with paste, and check that any puzzle or CAPTCHA has an alternative.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>In each case clause 9 says the web page "shall satisfy" the named WCAG 2.2 success criterion. Levels are as given in <a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2</a>. The "what to check" and "how to test" columns are our short summaries, not the standard's wording, so read the full success criterion before you record a result.</p>
+
+<h2 id="clauses-10-11">Clauses 10 and 11 (non-web documents and software)</h2>
+<p>These clauses are outside a pure web audit, but if you audit PDFs, other documents or apps, the text shows the following:</p>
+<ul>
+  <li>Clause 10 (non-web documents) has clauses with the same new WCAG 2.2 numbering: 10.2.4.11 Focus not obscured (minimum), 10.2.5.7 Dragging movements, 10.2.5.8 Target size (minimum), 10.3.2.6 Consistent help, 10.3.3.7 Redundant entry and 10.3.3.8 Accessible authentication (minimum). Some of them, such as 10.3.2.6 and 10.3.3.8, state the success criterion in a table adapted to documents rather than citing WCAG by reference.</li>
+  <li>Clause 11 (non-web software) has the same new clauses except consistent help. Clause 11.3.2.6 is marked "(Void)", with a note that WCAG 3.2.6 applies to sets of web pages and that "sets of non-web software" are extremely rare.</li>
+  <li>The 4.1.1 Parsing clauses, 10.4.1.1 and 11.4.1.1, are also Void.</li>
+</ul>
+
+<h2 id="parsing">4.1.1 Parsing: what "Void" means in practice</h2>
+<p>In V3.2.1, clause 9.4.1.1 was Parsing. In V4.1.1 it is "Void": the clause number is kept, but there is no requirement in it. The standard says void clauses are inserted to keep the numbering aligned with WCAG 2.2, and its note says the Parsing criterion was removed from WCAG 2.2 because the problems it was meant to prevent "either no longer exist or are addressed by other criteria".</p>
+<p>In practice:</p>
+<ul>
+  <li>When you audit against V4.1.1, there is nothing to test for 9.4.1.1: mark it "Void" rather than pass or fail, so your report follows the standard's own numbering.</li>
+  <li>When you audit against V3.2.1 or WCAG 2.1, 4.1.1 Parsing is still a criterion in that version, so keep testing it.</li>
+  <li>The standard says the problems Parsing covered "either no longer exist or are addressed by other criteria". Markup errors that change what assistive technology announces, such as a duplicate ID used by a label, can still fail other criteria, for example 1.3.1 Info and Relationships or 4.1.2 Name, Role, Value.</li>
+</ul>
+
+<h2 id="status">Status under the EAA and the WAD</h2>
+<p><strong>Web Accessibility Directive (WAD), Directive (EU) 2016/2102, public sector websites and apps.</strong> V3.2.1 (2021, WCAG 2.1) is cited under the WAD by Commission Implementing Decision (EU) 2021/1339. Source: <a href="https://eur-lex.europa.eu/eli/dec_impl/2021/1339/oj">Decision (EU) 2021/1339, EUR-Lex</a>.</p>
+<p><strong>European Accessibility Act (EAA), Directive (EU) 2019/882, covered products and services.</strong> As of 8 December 2026, we found no Official Journal decision citing any EN 301 549 version under the European Accessibility Act (Directive (EU) 2019/882). V4.1.1 itself includes an Annex ZB that shows how it relates to the essential requirements of the EAA, and a clause A.2 for evaluating conformity with them. That is content of the standard, not a citation in the Official Journal. Source: <a href="https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf">EN 301 549 V4.1.1 (ETSI)</a>.</p>
+<p>So for the client, ask which law applies, then state in your report which version of the standard you used and why. We will update this page if that changes.</p>
+
+<h2 id="checklist">Updating your audit process</h2>
+<ol>
+  <li>Add a version field to your audit template (V4.1.1 or V3.2.1) and show it on the report cover.</li>
+  <li>Add the six new clauses from the table above, with their WCAG 2.2 numbers, to your checklist.</li>
+  <li>Mark 9.4.1.1 as Void for V4.1.1, and keep 4.1.1 Parsing active for V3.2.1 or WCAG 2.1 audits.</li>
+  <li>Keep both clause columns, so one finding can be reported against V4.1.1 and V3.2.1 when a client needs both.</li>
+  <li>Add test steps for target size, sticky-element focus and drag alternatives to your manual test script, as automated tools may not cover them fully.</li>
+  <li>Add a login and multi-step form walk-through for accessible authentication and redundant entry.</li>
+  <li>Record the legal basis the client relies on (WAD, EAA or national rules) in the scope section, and re-check it when new decisions are published.</li>
+</ol>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li><a href="https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf">ETSI EN 301 549 V4.1.1 (2026-09), PDF</a>: foreword, clauses 9, 10, 11 and Annex ZB.</li>
+  <li><a href="https://www.etsi.org/deliver/etsi_en/301500_301599/301549/">ETSI EN 301 549, all published versions</a>.</li>
+  <li><a href="https://eur-lex.europa.eu/eli/dec_impl/2021/1339/oj">Commission Implementing Decision (EU) 2021/1339, EUR-Lex</a>.</li>
+  <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882">Directive (EU) 2019/882 (European Accessibility Act), EUR-Lex</a>.</li>
+  <li><a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2, W3C</a>.</li>
+</ul>
+
+<h2 id="next">Next step</h2>
+<p>Want a starting point? Try the free <a href="downloads/Tabstop-Kit_EAA-Quick-Check_v1.1.zip">20-point quick check (ZIP, 9 KB)</a>, or see the <a href="index.html#editions">editions</a>. The paid kit includes both V4.1.1 and V3.2.1 clause columns.</p>
+
+<p><strong>Not legal advice.</strong> This guide summarises a technical standard and public sources. It is not legal advice and does not guarantee compliance or certify anything. Ask a qualified lawyer what applies to a particular business.</p>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Tabstop Kit, the EAA Audit Kit. Contact: <a href="mailto:tabstopkit@gmail.com">tabstopkit@gmail.com</a>.</p>
+    <p>Payments are handled by Polar.sh (merchant of record).</p>
+    <p><a href="privacy.html">Privacy notice</a></p>
+    <p>Not legal advice. No guarantee of compliance or certification.</p>
+    <p>W3C, WCAG and EN 301 549 are referenced as standards; Tabstop Kit is not affiliated with W3C or ETSI/CEN/CENELEC.</p>
+  </div>
+</footer>
+</body>
+</html>
