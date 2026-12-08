@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free WCAG 2.2 quick checker bookmarklet | Tabstop Kit</title>
+<meta name="description" content="A free bookmarklet that flags possible WCAG 2.2 issues automated tools handle poorly: target size, focus not obscured, accessible authentication and dragging movements. No data leaves your browser.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Tabstop Kit</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#editions">Editions and prices</a></li>
+        <li><a href="en-301-549-v4-1-1.html">Guide: EN 301 549 V4.1.1</a></li>
+        <li><a href="accessibility-audit-report-template.html">Audit report template</a></li>
+        <li><a href="wcag-2-2-aa-checklist.html">WCAG 2.2 AA checklist</a></li>
+        <li><a href="wcag-2-2-checker.html" aria-current="page">WCAG 2.2 quick checker</a></li>
+        <li><a href="accessibility-statement-template.html">Statement template</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<h1>Free WCAG 2.2 quick checker bookmarklet</h1>
+<p>Last updated: 8 December 2026</p>
+<p>This free bookmarklet adds a results panel to any page you are testing. It looks at four of the criteria that are new in WCAG 2.2 and that automated tools handle poorly. It gives hints for you to check by hand. It does not tell you whether a page conforms.</p>
+
+<h2 id="checks">What it checks</h2>
+<ul>
+  <li><strong>2.5.8 Target size (minimum).</strong> Finds links, buttons and form controls smaller than 24 by 24 CSS px and outlines them in pink. It applies the spacing exception approximately (a 24 px circle around the target must not touch another target) and counts links inside sentences as "inline: likely exempt".</li>
+  <li><strong>2.4.11 Focus not obscured (minimum).</strong> Lists fixed and sticky elements, such as sticky headers and cookie banners. The "Tab-scan" button moves focus through every focusable element and reports those entirely covered by a fixed or sticky element.</li>
+  <li><strong>3.3.8 Accessible authentication (minimum).</strong> Flags password fields with <code>autocomplete="off"</code> or that block paste, and CAPTCHA-like iframes (reCAPTCHA, hCaptcha, Turnstile) where you should check for an alternative.</li>
+  <li><strong>2.5.7 Dragging movements.</strong> Flags <code>draggable="true"</code> elements, range inputs, and common slider and sortable class names, so you can check each has a single-pointer alternative.</li>
+</ul>
+
+<h2 id="limits">Limits</h2>
+<ul>
+  <li>Every result is a "possible issue, check manually". It is not a conformance result, and a clean result does not mean a page passes.</li>
+  <li>Target size: the spacing and inline exceptions are approximations, and the checker cannot see equivalent controls elsewhere on the page. Disabled controls are skipped.</li>
+  <li>Focus not obscured: the Tab-scan follows document order, tests nine points per element and only counts fixed or sticky coverers. It cannot see content covered by other kinds of overlay, and it does not judge partly covered elements.</li>
+  <li>Authentication: it cannot tell whether a login offers another way in (such as a passkey or email link). It sends a synthetic paste event to password fields, which a page script may react to. A synthetic event cannot detect every paste block.</li>
+  <li>Dragging: class-name matching is a guess. It misses custom widgets and flags some that are fine.</li>
+  <li>It only sees the main document. Content inside iframes and closed shadow roots is not checked.</li>
+  <li>Many WCAG 2.2 criteria, such as 3.2.6 Consistent Help, 3.3.7 Redundant Entry and 2.4.12, need manual testing. See the <a href="wcag-2-2-aa-checklist.html">WCAG 2.2 AA checklist</a>.</li>
+</ul>
+<p><strong>Privacy.</strong> The script has no dependencies and makes no network requests. It does not collect or send data. Results stay in your browser tab.</p>
+
+<h2 id="install">Install the bookmarklet</h2>
+<p>Drag this link to your bookmarks bar. On a keyboard, copy the link address from its context menu and paste it into a new bookmark.</p>
+<p><a class="bookmarklet" href="javascript:(function(){var s=document.createElement('script');s.src='https://tabstopkit.github.io/tools/wcag22-checker.js';document.body.appendChild(s);})();">WCAG 2.2 quick checker</a></p>
+<p>Open the page you want to test and click the bookmark. The panel opens and takes focus. Press Escape to close it. Run it again to refresh the results.</p>
+<p>Some sites block injected scripts with a Content Security Policy. If the bookmark does nothing there, use the console snippet below.</p>
+
+<h2 id="console">Console snippet</h2>
+<p>Open the developer tools console on the page, paste this line and press Enter. Your browser may ask you to type "allow pasting" first. A strict Content Security Policy can block this snippet as well. In that case, paste the full source of <a href="tools/wcag22-checker.js">wcag22-checker.js</a> into the console instead.</p>
+<pre><code>var s=document.createElement('script');s.src='https://tabstopkit.github.io/tools/wcag22-checker.js';document.body.appendChild(s);</code></pre>
+
+<h2 id="try">Try it on this page</h2>
+<p>This button loads the demo section below and runs the checker on it only. The demo has deliberately small targets, a sticky bar that covers a link, a password field that blocks paste, and a slider.</p>
+<p><button type="button" class="btn btn-primary" id="try-btn">Try it on this page</button></p>
+
+<section class="demo" id="demo" aria-labelledby="demo-h">
+  <h3 id="demo-h">Demo section</h3>
+  <p id="demo-note">The demo content is added when you press the button above. It contains targets that are deliberately too small, a sticky bar, a password field that blocks paste and a slider, so it is not loaded with the page.</p>
+</section>
+<template id="demo-tpl">
+  <p>Adjacent tiny buttons (too close together):</p>
+  <div class="row tight">
+    <button type="button" class="tiny" aria-label="Demo tiny A"></button><button type="button" class="tiny" aria-label="Demo tiny B"></button><button type="button" class="tiny" aria-label="Demo tiny C"></button>
+  </div>
+  <p>One tiny button with space around it (spacing exception likely met):</p>
+  <div class="row">
+    <button type="button" class="tiny far" aria-label="Demo spaced tiny"></button>
+  </div>
+  <p>A sentence with a <a href="#demo">tiny</a> inline link is likely exempt.</p>
+  <p>A sticky bar covers the link below (it is under the bar):</p>
+  <a class="coverlink" href="#demo">Covered demo link</a>
+  <div class="stickybar" id="demo-bar">Demo sticky bar</div>
+  <p><label for="demo-pw">Demo password (blocks paste)</label><br>
+  <input type="password" id="demo-pw" autocomplete="off" onpaste="return false"></p>
+  <p class="slider-demo"><label for="demo-range">Demo slider</label><br>
+  <input type="range" id="demo-range" min="0" max="10" value="3"></p>
+  <p draggable="true">Demo draggable paragraph</p>
+</template>
+
+<h2 id="next">Next step</h2>
+<p>This tool finds hints. A full audit needs manual tests for every criterion. The <a href="wcag-2-2-aa-checklist.html">WCAG 2.2 AA checklist</a> lists all 55 Level A and AA criteria, the <a href="en-301-549-v4-1-1.html">guide to EN 301 549 V4.1.1</a> explains the European standard, and the <a href="index.html#editions">kit</a> turns the checklist into an audit workbook.</p>
+<p><strong>Not legal advice.</strong> This tool gives automated hints. It does not guarantee compliance or certify anything.</p>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Tabstop Kit, the EAA Audit Kit. Contact: <a href="mailto:tabstopkit@gmail.com">tabstopkit@gmail.com</a>.</p>
+    <p>Payments are handled by Polar.sh (merchant of record).</p>
+    <p><a href="privacy.html">Privacy notice</a></p>
+    <p>Not legal advice. No guarantee of compliance or certification.</p>
+    <p>W3C, WCAG and EN 301 549 are referenced as standards; Tabstop Kit is not affiliated with W3C or ETSI/CEN/CENELEC.</p>
+  </div>
+</footer>
+<script>
+document.getElementById('try-btn').addEventListener('click', function () {
+  var demo = document.getElementById('demo');
+  if (!demo.querySelector('.row')) {
+    document.getElementById('demo-note').hidden = true;
+    demo.appendChild(document.getElementById('demo-tpl').content.cloneNode(true));
+  }
+  window.tabstopKitWcag22Scope = demo;
+  var s = document.createElement('script');
+  s.src = 'tools/wcag22-checker.js';
+  document.body.appendChild(s);
+});
+</script>
+</body>
+</html>
