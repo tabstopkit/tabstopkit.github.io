@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility audit report template: sections and free outline | Tabstop Kit</title>
+<meta name="description" content="What a WCAG accessibility audit report should contain, section by section, with a free copy-paste outline of headings and a description of the Tabstop Kit client report template.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Tabstop Kit</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#editions">Editions and prices</a></li>
+        <li><a href="en-301-549-v4-1-1.html">Guide: EN 301 549 V4.1.1</a></li>
+        <li><a href="accessibility-audit-report-template.html" aria-current="page">Audit report template</a></li>
+        <li><a href="wcag-2-2-aa-checklist.html">WCAG 2.2 AA checklist</a></li>
+        <li><a href="accessibility-statement-template.html">Statement template</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<h1>Accessibility audit report template: what to include, with a free outline</h1>
+<p>Last updated: 8 December 2026</p>
+<p>A WCAG audit report is the document a client keeps, forwards to developers and may attach to an accessibility statement. This page lists the sections a good report contains, shows a free copy-paste outline of headings, and describes the sections of the Client Report Template in the paid kit.</p>
+
+<figure>
+  <img src="img/report-cover.png" width="982" height="696" alt="Cover page of the client report template: the title Website accessibility audit report, with fill-in fields for logo, agency name, client, site, audit dates, auditor, report version and conformance target.">
+  <figcaption>Client report template from Tabstop Kit, cover page. The bracketed fields are yours to fill in.</figcaption>
+</figure>
+
+<h2 id="sections">What a good audit report contains</h2>
+<p>There is no single mandatory format. The W3C Website Accessibility Conformance Evaluation Methodology (WCAG-EM) describes what an evaluation report should include. These sections follow that approach, in a practical order.</p>
+<ol>
+  <li><strong>Executive summary.</strong> Two or three short paragraphs for a non-technical reader: what was audited, the conformance status you suggest, the most serious problems for users, and the recommended next step.</li>
+  <li><strong>Scope and sample.</strong> What is in scope (domains, sections, apps, documents, third-party content) and what is not. Explain how the sample of pages was chosen and list the pages with their URLs. A reader should be able to see that the sample is representative, and that the result describes the sample, not every page.</li>
+  <li><strong>Method.</strong> Which steps you followed (WCAG-EM is a common choice), which tools you used, and the browsers, operating systems and assistive technology you tested with. Another auditor should be able to repeat your tests.</li>
+  <li><strong>Conformance target.</strong> The standard and version you audited against, for example WCAG 2.2 AA, and where relevant the matching EN 301 549 version. State this on the cover and in the method, because a result against one version does not carry over to another.</li>
+  <li><strong>Results by principle.</strong> Counts of criteria that pass, fail, are not applicable or were not tested, grouped by the four WCAG principles: Perceivable, Operable, Understandable and Robust.</li>
+  <li><strong>Issues with severity and remediation.</strong> One row per issue: where it is, which success criterion it fails, who it affects, a severity, and a concrete recommendation. Add an owner and a date so the list can be tracked.</li>
+  <li><strong>Statement inputs.</strong> The facts a client needs to write or update an accessibility statement: conformance status, content that is not accessible, and the date and method of the assessment. See the <a href="accessibility-statement-template.html">accessibility statement template</a> page.</li>
+  <li><strong>Appendix by criterion.</strong> A result for every success criterion in scope, so the client can see what was checked, not only what failed. See the <a href="wcag-2-2-aa-checklist.html">WCAG 2.2 AA checklist</a> for the full list.</li>
+</ol>
+<p>Source: <a href="https://www.w3.org/TR/WCAG-EM/">WCAG-EM 2.0, W3C</a>, which builds on WCAG-EM 1.0. It defines five steps (define the evaluation scope, explore, select a representative sample set, evaluate it, report the findings) and says a report documents the scope, conformance target, sample and outcomes, with at least one example for each success criterion not met. Success criteria and levels: <a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2, W3C</a>.</p>
+
+<h2 id="outline">Free copy-paste outline of section headings</h2>
+<p>Paste this into any document editor and apply heading styles. It is free to use.</p>
+<pre tabindex="0" aria-label="Report outline, scrollable"><code>1. Executive summary
+2. Scope and sample
+   2.1 Scope
+   2.2 Sample
+3. Method
+   3.1 Standards and conformance target
+   3.2 Tools and environment
+4. Results overview
+   4.1 Criteria by result (by principle)
+   4.2 Issues by severity and status
+5. Detailed findings
+6. Remediation roadmap
+7. Accessibility statement inputs
+Appendix A: Results by success criterion
+Disclaimer</code></pre>
+
+<h2 id="severity">A simple severity scale</h2>
+<p>Pick a scale and define it in the report, so developers know what to fix first. One common four-level scale:</p>
+<ul>
+  <li><strong>Critical:</strong> blocks users from completing an important task.</li>
+  <li><strong>Serious:</strong> makes a task very hard or needs a workaround.</li>
+  <li><strong>Moderate:</strong> causes difficulty, but users can still finish.</li>
+  <li><strong>Minor:</strong> a small barrier or a best-practice gap.</li>
+</ul>
+<p>These definitions are our own wording, not part of WCAG. Whatever you use, apply it the same way to every issue.</p>
+
+<h2 id="kit-template">What the Client Report Template in the kit contains</h2>
+<p>The Freelancer edition of the kit includes a Word document (.docx), the Client Report Template. We read its actual contents. Its headings are:</p>
+<ol>
+  <li><strong>Cover:</strong> placeholders for your logo, agency name, client, site, audit dates, who prepared it, report version and date, and conformance target (WCAG 2.2 AA with EN 301 549 V4.1.1, or WCAG 2.1 AA with EN 301 549 V3.2.1).</li>
+  <li><strong>Executive summary:</strong> guidance text for two or three paragraphs, plus a line for the suggested conformance status from the workbook Dashboard.</li>
+  <li><strong>Scope and sample:</strong> Scope and Sample subsections, with a sample pages table (ID, page or template, URL, type, reason selected).</li>
+  <li><strong>Method:</strong> the five WCAG-EM steps, a Standards subsection, and a Tools and environment table (browsers, operating systems and devices, assistive technology, tools).</li>
+  <li><strong>Results overview:</strong> a criteria-by-result table for each principle (pass, fail, not applicable, not tested, total) and counts of issues by severity and by status.</li>
+  <li><strong>Detailed findings:</strong> a table with the same columns as the workbook Issues sheet: ID, page ID, SC, description, impact on users, severity, recommendation, effort, status, owner, due date and verified date. The first row is an example to delete.</li>
+  <li><strong>Remediation roadmap:</strong> a table that groups fixes into four priorities (fix first, fix next, fix when convenient, verify).</li>
+  <li><strong>Accessibility statement status:</strong> a prompt to state whether a statement exists, whether it needs updating, and who will publish it.</li>
+  <li><strong>Appendix A:</strong> WCAG to EN 301 549 clause mapping table, with the V4.1.1 and V3.2.1 clause for each criterion, and a note that clause 9.4.1.1 (Parsing) is Void in V4.1.1.</li>
+  <li><strong>Disclaimer:</strong> a short "not legal advice or certification" note.</li>
+</ol>
+<p>It is a template with placeholders, not a finished report. The figures in it come from the audit workbook that is in the same kit: you fill in the Project sheet, work through the criteria, and copy the Dashboard numbers across. The template does not have a separate "results by criterion" section: the per-criterion results live in the workbook, and Appendix A lists the clause mapping. If you want per-criterion results in the report, paste them in as an extra appendix.</p>
+
+<h2 id="next">Next step</h2>
+<p>Want the finished template and the workbook that feeds it? Try the free <a href="downloads/Tabstop-Kit_EAA-Quick-Check_v1.1.zip">20-point quick check (ZIP, 9 KB)</a>, or see the paid kit in the <a href="index.html#editions">editions</a>.</p>
+<p><strong>Not legal advice.</strong> This page describes report structure in general terms. It is not legal advice and does not guarantee compliance or certify anything. Ask a qualified lawyer what applies to a particular business.</p>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Tabstop Kit, the EAA Audit Kit. Contact: <a href="mailto:tabstopkit@gmail.com">tabstopkit@gmail.com</a>.</p>
+    <p>Payments are handled by Polar.sh (merchant of record).</p>
+    <p><a href="privacy.html">Privacy notice</a></p>
+    <p>Not legal advice. No guarantee of compliance or certification.</p>
+    <p>W3C, WCAG and EN 301 549 are referenced as standards; Tabstop Kit is not affiliated with W3C or ETSI/CEN/CENELEC.</p>
+  </div>
+</footer>
+</body>
+</html>
